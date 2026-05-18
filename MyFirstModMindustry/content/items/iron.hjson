@@ -1,0 +1,9 @@
+name: Iron
+description: "A heavy iron. "
+color: "#c8c8c8"
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 2
+cost: 1.8
+research: hematite

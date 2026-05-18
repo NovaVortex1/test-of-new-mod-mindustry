@@ -1,0 +1,9 @@
+name: Bauxite
+description: "A heavy, iron-contaminated bauxite ore used as the primary source of aluminum. Requires industrial refinement before it can be processed into usable metal."
+color: 9f4e3f
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 1.4
+cost: 1.4
+research: copper

@@ -1,0 +1,9 @@
+name: Super battery
+description: Portable energy super sell, for your big amount of energy.
+color: "#1f1f6e"
+explosiveness: 0.4
+flammability: 0.3
+radioactivity: 0
+hardness: 1.3
+cost: 2.3
+research: iron

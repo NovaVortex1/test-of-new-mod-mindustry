@@ -1,0 +1,15 @@
+name: Lead steel wall
+type: Wall
+description: A wall made of lead steel. It is stronger than a regular titanium wall, but also more expensive and heavier.
+health: 2200
+size: 2
+requirements: [
+    lead-steel/32
+]
+category: defense
+research: {
+    parent: small-lead-steel-wall
+    requirements: [
+        lead-steel/2000
+    ]
+}

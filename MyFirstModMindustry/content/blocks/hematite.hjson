@@ -1,0 +1,4 @@
+name: Hematite ore
+type: OreBlock
+itemDrop: hematite
+mapColor: "#c8c8c8"

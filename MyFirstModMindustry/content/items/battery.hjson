@@ -1,0 +1,9 @@
+name: Battery
+description: Portable energy sell, for your energy.
+color: "#606060"
+explosiveness: 0.1
+flammability: 0.1
+radioactivity: 0
+hardness: 1.2
+cost: 1.9
+research: iron

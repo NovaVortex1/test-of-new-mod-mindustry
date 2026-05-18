@@ -1,0 +1,127 @@
+name: penetration
+type: ItemTurret
+size: 5
+health: 4200
+reload: 300
+range: 400
+rotateSpeed: 0.65
+recoil: 14
+recoilTime: 55
+itemCapacity: 10
+shootSound: shootScepterSecondary
+shootEffect: steam
+outlineIcon: false
+outlinedIcon: -1
+targetAir: false
+shootSoundVolume: 1
+inaccuracy: 1.5
+shootCone: 1
+ammoPerShot: 6
+maxAmmo: 18
+coolantMultiplier: 0.45
+shootY: 2
+
+/*
+drawer: {
+    type: DrawTurret
+    parts: [ 
+        {
+            type: RegionPart
+            suffix: ""
+            progress: heat
+            heatProgress: heat
+            heatColor: "#ce662169"
+        }
+    ]
+
+}
+*/
+ammoTypes: {
+thorium: {
+    type: BasicBulletType
+    speed: 35
+    damage: 320
+    lifetime: 20
+    width: 12
+    height: 25
+    hitSize: 25
+    drawSize: 25
+    collides: true
+    collidesTiles: true
+    collidesAir: false
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+    splashDamageRadius: 15
+    splashDamage: 40
+    pierce: true
+    pierceCap: 6
+    pierceDamageFactor: 0.8
+}
+plastanium: {
+    type: BasicBulletType
+    speed: 35
+    damage: 470
+    lifetime: 20
+    width: 12
+    height: 25
+    hitSize: 25
+    drawSize: 25
+    collides: true
+    collidesTiles: true
+    collidesAir: false
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+    splashDamageRadius: 15
+    splashDamage: 45
+    pierce: false
+    fragBullets: 8
+    fragSpread: 360
+    fragVelocityMin: 1.2
+    fragVelocityMax: 2.6
+    fragLifeMin: 1
+    fragLifeMax: 20
+    fragOnHit: true
+    fragOnDespawn: false
+        fragBullet: {
+        type: BasicBulletType
+        speed: 4
+        damage: 25
+        lifetime: 2
+        width: 8
+        height: 8
+        hitSize: 8
+        drawSize: 20
+        collides: true
+        collidesTiles: true
+        hitEffect: flakExplosion
+        despawnEffect: flakExplosion
+        }
+    }
+}
+
+
+consumes: {
+    coolant: {
+        amount: 0.40
+    }
+}
+
+
+requirements: [
+    copper/800
+    silicon/500
+    graphite/750
+    steel/200
+]
+
+canOverdrive: true
+category: turret
+
+research: {
+    parent: fuse
+    requirements: [
+    copper/7500
+    graphite/7500
+        silicon/5000
+    ]
+}

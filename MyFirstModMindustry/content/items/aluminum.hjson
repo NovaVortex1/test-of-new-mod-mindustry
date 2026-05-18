@@ -1,0 +1,9 @@
+name: Aluminum
+description: "A lightweight, brushed aluminum ingot with a cool metallic sheen. Perfect for advanced circuitry and lightweight frames."
+color: "#A1A1A0"
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 1.8
+cost: 2.2
+research: bauxite

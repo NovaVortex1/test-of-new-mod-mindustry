@@ -1,0 +1,12 @@
+name: steam
+type: liquid
+gas: true
+description: A hot, low visible gas produced by boiling water. It can be used to power certain factories, power stations, and weapons.
+color: f0f0f0
+explosiveness: 0.1
+viscosity: 0.1
+flammability: 0
+temperature: 0.8
+coolant: false
+research: water
+

@@ -1,0 +1,11 @@
+name: gasoline
+type: liquid
+description: "A high-energy fuel distilled from crude oil, used in advanced combustion processes."
+color: "#ffcc55"
+explosiveness: 0.35
+flammability: 0.8
+viscosity: 0.15
+temperature: 0.5
+heatCapacity: 0.4
+coolant: false
+research: oil

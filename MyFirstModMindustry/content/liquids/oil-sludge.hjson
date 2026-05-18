@@ -1,0 +1,10 @@
+name: oil-sludge
+type: liquid
+description: "Dense sludge left after oil cracking. It contains heavy residues and can be processed further."
+color: "#3d311a"
+explosiveness: 0.07
+flammability: 0.15
+viscosity: 0.7
+temperature: 0.55
+coolant: false
+research: oil

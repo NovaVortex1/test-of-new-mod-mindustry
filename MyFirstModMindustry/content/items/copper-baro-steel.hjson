@@ -1,0 +1,9 @@
+name: Copper baro-steel
+description: A bar of copper baro-steel, a strong alloy of copper and steel. It is used in various constructions and crafting recipes.
+color: 9f4e3f
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 3
+cost: 2.5
+research: copper

@@ -1,0 +1,17 @@
+type: Wall
+name: Structural beam
+description: A strong beam used for construction.
+health: 1520
+size: 2
+requirements: [
+    titanium/15 
+    lead-steel/8 
+]
+category: defense
+research: {
+    parent: structural-beam-small
+    requirements: [
+        titanium/250
+        lead-steel/100 
+    ]
+}

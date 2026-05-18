@@ -1,0 +1,17 @@
+type: Wall
+name: Big structural beam
+description: A big version of the structural beam.
+health: 3040
+size: 3
+requirements: [
+    titanium/30 
+    lead-steel/18 
+]
+category: defense
+research: {
+    parent: structural-beam
+    requirements: [
+        titanium/1500
+        lead-steel/800
+    ]
+}

@@ -1,0 +1,65 @@
+name: Boiler
+type: GenericCrafter
+description: "A boiler that requires water and fuel to produce steam. Does not require power to operate."
+size: 3
+health: 550
+solid: true
+destructible: true
+hasLiquids: true
+hasItems: true
+itemCapacity: 20
+liquidCapacity: 120
+craftTime: 60
+
+consumes: {
+    items: [
+        coal/2
+    ]
+    liquid: {
+        liquid: water
+        amount: 0.166667
+    }
+}  
+outputLiquid: steam/0.25
+
+requirements: [
+    copper/70,
+    lead/60,
+    graphite/40,
+    metaglass/20
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: water
+      suffix: -water
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: steam
+      suffix: -steam
+    }
+    {
+      type: DrawRegion
+      suffix: -top
+    }
+  ]
+}
+
+
+category: production
+research: {
+    parent: mechanical-pump
+    requirements: [
+        copper/1500
+        lead/800
+        graphite/800
+        metaglass/300
+    ]
+}

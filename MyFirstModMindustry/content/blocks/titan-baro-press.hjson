@@ -1,0 +1,57 @@
+name: "Titan bar-press"
+type: GenericCrafter
+description: "A large press used to create copper bar-steel bars."
+size: 2
+health: 1200
+hasPower: true
+hasItems: true
+hasLiquids: true
+craftTime: 120
+craftEffect: {
+    type: particleEffect
+    particles: 12
+    lifetime: 50
+    randLength: false
+    length: 3
+    baseLength: 0
+    cone: 360
+    baseRotation: 90
+    colorFrom: cccccc33
+    colorTo: ffffff00
+    sizeFrom: 1.0
+    sizeTo: 2.5
+    offsetX: 0
+    offsetY: 0
+}
+
+
+consumes: {
+    power: 1.2
+    items: [
+        copper/4
+        graphite/1
+    ]
+    liquid: {
+        liquid: steam
+        amount: 0.1666667
+    }
+}
+
+outputItem: copper-baro-steel/2
+
+requirements: [
+    lead-steel/25
+    titanium/175
+    silicon/50
+]
+
+category: crafting
+
+research: {
+    parent: lead-steel-smelter
+    requirements: [
+        lead-steel/400
+        titanium/850
+        silicon/250
+    ]
+}

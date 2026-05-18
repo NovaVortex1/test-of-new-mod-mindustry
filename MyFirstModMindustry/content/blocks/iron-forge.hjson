@@ -1,0 +1,68 @@
+name: Steel forge
+type: GenericCrafter
+description: A furnace capable of turning iron into pure steel using graphite and energy.
+size: 3
+health: 1500
+hasPower: true
+hasItems: true
+craftTime: 120
+warmupSpeed: 0.03
+craftEffect: steam
+
+
+drawer: {
+  type: "DrawMulti"
+  drawers: [
+    {
+      type: "DrawRegion"    
+    }
+    {
+      type: "DrawWarmupRegion" 
+      color: "#ffa33ac2"  
+      sinMag: 0.5
+      sinScl: 6.0
+    }
+  ]
+}
+
+
+
+consumes: {
+    power: 3.4
+    items: [
+        iron/5
+        graphite/2
+    ]
+    liquid: {
+        liquid: water
+        amount: 0.1666667
+    }
+}
+
+outputItem: steel/5
+outputLiquids: [
+    {
+        liquid: steam
+        amount: 0.1666667
+    }
+]
+
+requirements: [
+    copper/175
+    silicon/25
+    lead-steel/50
+    graphite/45
+    iron/100
+]
+
+category: crafting
+
+research: {
+    parent: hematite-forge
+    requirements: [
+        copper/1400
+        silicon/1000
+        graphite/500
+        iron/500
+    ]
+}

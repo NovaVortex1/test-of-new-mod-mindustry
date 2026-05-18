@@ -1,0 +1,60 @@
+name: Small steam Turbine
+description: Produces power from steam.
+type: ConsumeGenerator
+size: 2
+category: power
+
+hasLiquids: true
+liquidCapacity: 10
+
+consumes: {
+  liquid: {
+    liquid: steam
+    amount: 0.08
+  }
+}
+
+requirements: [
+    copper/200
+    lead-steel/75
+    graphite/150
+]
+research: {
+    parent: steam-generator
+    requirements: [
+        copper/1000
+        graphite/500
+        lead-steel/500
+    ]
+}
+
+outputsPower: true
+powerProduction: 4.166
+update: true
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: ""
+    }
+    {
+      type: DrawRegion
+      suffix: "-rotator"
+      rotateSpeed: 24
+    }
+    {
+      type: DrawParticles
+      color: ffffff
+      alpha: 0.6
+      particleSize: 2
+      particles: 8
+      particleLife: 20
+      particleRad: 6
+    }
+  ]
+}
+
+ambientSound: loopSteam
+ambientSoundVolume: 0.7

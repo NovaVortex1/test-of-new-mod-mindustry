@@ -1,0 +1,9 @@
+name: Hematite
+description: "A heavy, iron-contaminated bauxite ore used as the primary source of aluminum. Requires industrial refinement before it can be processed into usable metal."
+color: "#c8c8c8"
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 1.5
+cost: 1.5
+research: copper

@@ -1,0 +1,12 @@
+name: Lead steel
+description: A dense alloy of lead and steel. It is very strong, but also very heavy
+
+color: 838383
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 2
+cost: 1.5
+research: {
+    parent: lead
+}

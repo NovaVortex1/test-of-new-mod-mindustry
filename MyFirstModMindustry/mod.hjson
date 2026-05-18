@@ -1,0 +1,9 @@
+name: "my-mod"
+displayName: "Quazar++"
+author: "NexAshfall"
+description: "A mod that adds a ton of new features and improvements to the game."
+version: "1.0.0"
+minGameVersion: "154"
+subtitle: "first of firsts of my mods"
+hidden: false
+//dependencies: ["multi-crafter"]

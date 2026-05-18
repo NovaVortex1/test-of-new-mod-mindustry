@@ -1,0 +1,49 @@
+name: Lead steel smelter
+type: GenericCrafter
+description: A smelter that produces dense lead steel. 
+size: 2
+health: 650
+hasPower: true
+hasItems: true
+itemCapacity: 10
+craftTime: 80
+
+craftEffect: {
+    type: ParticleEffect
+    particles: 8
+    lifetime: 85
+    length: 4
+    baseLength: 0
+    cone: 360
+    baseRotation: 0
+    colorFrom: 66666633
+    colorTo: 99999900
+    sizeFrom: 1.5
+    sizeTo: 3
+    offsetX: 0
+    offsetY: 0
+}
+
+consumes: {
+    power: 0.7
+    items: [
+        lead/2
+        coal/1
+    ]
+}
+outputItem: lead-steel/1
+
+requirements: [
+    lead/50
+    copper/25
+    graphite/15
+]
+category: crafting
+research: {
+    parent: silicon-smelter
+    requirements: [
+        lead/800
+        copper/400
+        graphite/500
+    ]
+}

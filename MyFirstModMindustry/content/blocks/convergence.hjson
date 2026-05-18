@@ -1,0 +1,276 @@
+name: Convergence 
+type: ItemTurret
+size: 4
+health: 3000
+reload: 120
+range: 240
+shootY: -6
+rotateSpeed: 0.7
+recoil: 7.5
+recoilTime: 35
+itemCapacity: 10
+shootSound: shootFlamePlasma
+shootEffect: shootBig
+outlineIcon: false
+shootWarmupSpeed: 0.01
+minWarmup: 0.99
+cooldownTime: 0.001
+linearWarmup: true
+predictTarget: false
+targetAir: false
+shootSoundVolume: 1
+coolantMultiplier: 0.45
+inaccuracy: 4.5
+shootCone: 1
+
+
+ammoTypes: {
+  thorium: {
+    type: BasicBulletType
+    speed: 6
+    damage: 220
+    lifetime: 40
+    width: 38
+    height: 38
+    hitSize: 38
+    drawSize: 38
+    collides: true
+    collidesTiles: true
+    collidesAir: false
+    frontColor: "#ffffff"
+    backColor: "#a855f7"
+    trailColor: "#b55cff80"
+    trailWidth: 4
+    trailLength: 20
+    hitEffect: "thoriumShoot"
+    despawnEffect: "thoriumShoot"
+    status: "melting"
+    statusDuration: 180
+    splashDamageRadius: 56
+    splashDamage: 200
+    lightColor: "#b55cff"
+    lightRadius: 28
+    lightOpacity: 0.9
+
+    fragBullet: {
+      type: BasicBulletType
+      speed: 4
+      
+      damage: 48
+      lifetime: 18
+      width: 8
+      height: 8
+      hitSize: 8
+      drawSize: 20
+      collides: true
+      collidesTiles: true
+      frontColor: "#ffffff"
+      backColor: "#d9a3ff"
+      trailColor: "#d9a3ff80"
+      trailWidth: 2
+      trailLength: 6
+      hitEffect: "hitBulletColor"
+      despawnEffect: "flakExplosion"
+      status: "melting"
+      statusDuration: 60
+      lightColor: "#d9a3ff"
+      lightRadius: 10
+    }
+    fragBullets: 18
+    fragSpread: 20
+  }
+
+  surge-alloy: {
+    type: BasicBulletType
+    speed: 5.2
+    damage: 380
+    lifetime: 46.1538
+    width: 38
+    height: 38
+    hitSize: 38
+    drawSize: 38
+    collidesAir: false
+    collides: true
+    collidesTiles: true
+    frontColor: "#ffffff"
+    backColor: "#ff9a2a"
+    trailColor: "#ff9a2a80"
+    trailWidth: 4.5
+    trailLength: 18
+    hitEffect: "lightning"
+    despawnEffect: "flakExplosion"
+    status: "melting"
+    statusDuration: 180
+    splashDamageRadius: 44
+    splashDamage: 160
+    lightColor: "#ff9a2a"
+    lightRadius: 30
+    lightOpacity: 0.95
+
+    fragBullet: {
+      type: BasicBulletType
+      speed: 4
+      damage: 22
+      lifetime: 14
+      width: 6
+      height: 6
+      hitSize: 6
+      drawSize: 16
+      collides: true
+      collidesTiles: true
+      frontColor: "#ffffff"
+      backColor: "#ffdca8"
+      trailColor: "#ffdca880"
+      trailWidth: 1.8
+      trailLength: 6
+      hitEffect: "hitLancer"
+      despawnEffect: "hitLancer"
+      status: "melting"
+      statusDuration: 120
+      lightColor: "#ffdca8"
+      lightRadius: 8
+    }
+    fragBullets: 12
+    fragSpread: 30
+    lightning: 12
+    lightningDamage: 35
+    lightningLength: 15
+    lightningColor: "#ff9a2a"
+  }
+
+  titanium: {
+    type: BasicBulletType
+    speed: 7
+    damage: 190
+    lifetime: 34.2857
+    width: 38
+    height: 38
+    hitSize: 38
+    drawSize: 38
+    collides: true
+    collidesTiles: true
+    collidesAir: false
+    frontColor: "#ffffff"
+    backColor: "#91f1ff"
+    trailColor: "#91f1ff80"
+    trailWidth: 2.6
+    trailLength: 14
+    hitEffect: "lightningCharge"
+    despawnEffect: "scatheExplosion"
+    status: "melting"
+    statusDuration: 180
+    splashDamageRadius: 64
+    splashDamage: 220     
+    lightColor: "#91f1ff"
+    lightRadius: 24
+    lightOpacity: 0.85
+
+    fragBullet: {
+      type: BasicBulletType
+
+      speed: 4
+      damage: 30
+      lifetime: 16
+      width: 7
+      height: 7
+      hitSize: 7
+      drawSize: 18
+      collides: true
+      collidesTiles: true
+      frontColor: "#ffffff"
+      backColor: "#cfefff"
+      trailColor: "#cfefff80"
+      trailWidth: 1.6
+      trailLength: 6
+      hitEffect: "hitBulletColor"
+      despawnEffect: "flakExplosion"
+      status: "melting"
+      statusDuration: 60
+      lightColor: "#cfefff"
+      lightRadius: 9
+    }
+    fragBullets: 10
+    fragSpread: 36
+  }
+  iron: {
+    type: BasicBulletType
+    speed: 7
+    damage: 120
+    lifetime: 40
+    width: 28
+    height: 28
+    hitSize: 28
+    drawSize: 28
+    collides: true
+    collidesTiles: true
+    collidesAir: false
+    frontColor: "#d4d4d4"
+    backColor: "#8a8a8a"
+    trailColor: "#d4d4d480"
+    trailWidth: 3
+    trailLength: 16
+    hitEffect: "hitBulletBig"
+    despawnEffect: "hitBulletBig"
+    status: "melting"
+    statusDuration: 180
+    splashDamageRadius: 56
+    splashDamage: 200
+    lightColor: "#d4d4d4"
+    lightRadius: 14
+    lightOpacity: 0.8
+    fragBullet: {
+      type: BasicBulletType
+      speed: 4
+      damage: 22
+      lifetime: 16
+      width: 7
+      height: 7
+      hitSize: 7
+      drawSize: 14
+      collides: true
+      collidesTiles: true
+      frontColor: "#ffffff"
+      backColor: "#d4d4d4"
+      trailColor: "#d4d4d480"
+      trailWidth: 1.2
+      trailLength: 6
+      hitEffect: "hitBulletColor"
+      despawnEffect: "flakExplosion"
+      status: "melting"
+      statusDuration: 90
+      lightColor: "#d4d4d4"
+      lightRadius: 8
+    }
+    fragBullets: 8
+    fragSpread: 22
+  }
+}
+
+consumes: {
+    coolant: {
+        amount: 0.3
+    }
+}
+
+requirements: [
+    copper/600
+    silicon/200
+    lead/175
+    graphite/750
+    titanium/750
+    iron/200
+]
+
+canOverdrive: true
+category: turret
+
+research: {
+    parent: fuse
+    requirements: [
+      copper/6000
+      silicon/2000
+      lead/1750
+      graphite/7500
+      titanium/7500
+    ]
+}

@@ -1,0 +1,4 @@
+name: Bauxite
+type: OreBlock
+itemDrop: bauxite
+mapColor: "#8a4b2a"

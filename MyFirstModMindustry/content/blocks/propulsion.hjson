@@ -1,0 +1,123 @@
+name: Propulsion
+type: ItemTurret
+description: "A turret that shoots propulsion bullets, which push targets back on hit."
+size: 3
+health: 1000
+range: 240
+reload: 10
+ammoPerShot: 1
+inaccuracy: 2
+recoil: 3
+recoilTime: 10
+shake: 1
+shootCone: 10
+shootX: 0
+shootY: 10
+shootWarmupSpeed: 0.05
+minWarmup: 0.99
+shootSound: shoot
+linearWarmup: true
+outlineColor: 00000000
+heatColor: "#e65e2a99"
+shootSoundVolume: 1
+
+drawer: {
+    type: DrawTurret
+    parts: [
+        {
+            type: RegionPart
+            suffix: "-l-wing"
+            progress: warmup
+            moveX: -3.15
+            moveY: -3.15
+        }
+        {
+            type: RegionPart
+            suffix: "-r-wing"
+            progress: warmup
+            moveX:  3.15
+            moveY: -3.15
+        }
+        {
+            type: RegionPart
+            suffix: "-top"
+            progress: heat
+            heatProgress: heat
+            heatColor: "ff3300"
+        }
+    ]
+}
+
+ammoTypes: {
+    graphite: {
+        speed: 6
+        shootEffect: shootBig
+        smokeEffect: shootSmallSmoke
+        hitEffect: hitBulletBig
+        hitColor: 95abd9
+        despawnEffect: hitBulletBig
+        damage: 14
+        ammoMultiplier: 4
+        width: 7
+        height: 9
+        knockback: 2.3
+    }
+    silicon: {
+        speed: 6
+        shootEffect: shootBig
+        smokeEffect: shootSmallSmoke
+        hitEffect: hitBulletBig
+        hitColor: ffc999
+        despawnEffect: hitBulletBig
+        reloadMultiplier: 1.2
+        damage: 13
+        width: 7
+        ammoMultiplier: 4
+        height: 19
+        knockback: 2.3
+        homingPower: 0.1
+        homingRange: 100
+        homingDelay: 10
+    }
+    thorium: {
+        speed: 6
+        shootEffect: shootBig
+        smokeEffect: shootSmallSmoke
+        hitEffect: hitBulletBig
+        hitColor: a6ff4d
+        despawnEffect: hitBulletBig
+        damage: 21
+        reloadMultiplier: 0.7
+        width: 7
+        ammoMultiplier: 4
+        height: 19
+        knockback: 4
+    }
+}
+
+consumes: {
+    coolant: {
+        amount: 0.2
+    }
+}
+
+requirements: [
+    copper/200
+    silicon/100
+    graphite/150
+    steel/150
+]
+
+canOverdrive: true
+category: turret
+
+research: {
+    parent: duo
+    requirements: [
+        copper/1000
+        silicon/500
+        lead/500
+        graphite/500
+        titanium/1000
+    ]
+}

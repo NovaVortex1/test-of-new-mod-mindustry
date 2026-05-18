@@ -1,0 +1,15 @@
+name: Small copper baro-steel wall
+type: Wall
+description: A small wall made of copper baro-steel. It is stronger than a regular copper wall, but also more expensive.
+health: 400
+size: 1
+requirements: [
+    copper-baro-steel/6
+]
+category: defense
+research: {
+    parent: copper-wall-large
+    requirements: [
+        copper-baro-steel/150
+    ]
+}

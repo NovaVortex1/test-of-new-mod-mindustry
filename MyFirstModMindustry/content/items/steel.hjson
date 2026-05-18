@@ -1,0 +1,9 @@
+name: Steel
+description: "An alloy of iron and carbon "
+color: "#8c8c96"
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+hardness: 3
+cost: 2
+research: iron

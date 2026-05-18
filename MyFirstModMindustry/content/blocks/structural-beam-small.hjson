@@ -1,0 +1,17 @@
+type: Wall
+name: Small structural beam
+description: A small version of the Structural Beam.
+health: 380
+size: 1
+requirements: [
+    titanium/4 
+    lead-steel/2
+]
+category: defense
+research: {
+    parent: copper-wall
+    requirements: [
+        titanium/60
+        lead-steel/25 
+    ]
+}

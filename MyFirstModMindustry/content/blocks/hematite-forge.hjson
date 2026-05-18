@@ -1,0 +1,63 @@
+name: Hematite forge
+type: GenericCrafter
+description: A furnace capable of turning hematite into pure iron using graphite and energy.
+size: 3
+health: 1350
+hasPower: true
+hasItems: true
+hasLiquids: true
+liquidCapacity: 60
+craftTime: 120
+warmupSpeed: 0.03
+
+
+drawer: {
+  type: "DrawMulti"
+  drawers: [
+    {
+      type: "DrawRegion"    
+    }
+    {
+      type: "DrawWarmupRegion" 
+      color: "#ff4800a4"         
+      sinMag: 0.5
+      sinScl: 6.0
+    }
+  ]
+}
+
+
+
+consumes: {
+    power: 3
+    items: [
+        hematite/4
+        graphite/3
+    ]
+}
+
+outputItem: iron/3
+outputLiquids: [
+    {
+        liquid: "slag",
+        amount: "0.03333"
+    }
+]
+
+requirements: [
+    lead-steel/25
+    titanium/100
+    silicon/50
+]
+
+category: crafting
+
+research: {
+    parent: lead-steel-smelter
+    requirements: [
+        copper/1400
+        silicon/1000
+        graphite/500
+        lead-steel/500
+    ]
+}

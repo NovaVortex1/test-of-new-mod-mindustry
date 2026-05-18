@@ -1,0 +1,113 @@
+name: Suppression
+category: turret
+type: ItemTurret
+description: "A compact dual-barrel anti-air turret with alternating fire. Effective at suppressing aerial threats with rapid bursts of ammunition."
+
+size: 3
+health: 800
+solid: true
+destructible: true
+hasItems: true
+itemCapacity: 40
+range: 280
+
+targetAir: true
+targetGround: false
+
+recoil: 1.2
+recoilTime: 15
+
+reload: 6
+inaccuracy: 5
+shootCone: 15
+shootEffect: shootSmall
+shootX: 0
+shootY: 11
+
+outlineIcon: false
+heatColor: "#d4462680"
+
+shoot: {
+    type: ShootAlternate
+    shots: 1
+    barrels: 2
+    spread: 7
+    barrelOffset: 10
+    mirror: false
+}
+
+ammoTypes: {
+    copper: {
+        type: BasicBulletType
+        speed: 6
+        damage: 9
+        width: 6
+        height: 6
+        lifetime: 47
+        shootEffect: shootSmall
+        despawnEffect: hitBulletSmall
+        trailColor: "#eb742480"
+        trailChance: 0.7
+        trailWidth: 1.6
+        trailLength: 8
+    }
+    silicon: {
+        type: BasicBulletType
+        speed: 5
+        damage: 12
+        width: 8
+        height: 8
+        lifetime: 56
+        reloadMultiplier: 1.2
+        shootEffect: shootSmall
+        despawnEffect: hitBulletSmall
+        trailColor: "#a0a0ff80"
+        trailChance: 0.5
+        trailWidth: 2.4
+        trailLength: 10
+        homingPower: 0.05
+        homingRange: 24
+    }
+    iron: {
+        type: BasicBulletType
+        speed: 4.5
+        damage: 16
+        width: 10
+        height: 10
+        lifetime: 62
+        shootEffect: shootSmall
+        despawnEffect: hitBulletSmall
+        trailColor: "#e7e7e780"
+        trailChance: 0.3
+        trailWidth: 1.2
+        trailLength: 12
+        knockback: 0.2
+    }
+}
+
+consumes: {
+    coolant: {
+        amount: 0.25
+        optional: true
+        booster: true
+    }
+}
+
+coolantMultiplier: 1
+
+requirements: [
+    copper/120
+    iron/80
+    silicon/40
+    aluminum/30
+]
+
+research: {
+    parent: scatter
+    requirements: [
+        copper/600
+        iron/400
+        silicon/200
+        aluminum/150
+    ]
+}
